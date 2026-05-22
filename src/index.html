@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Carta para ti</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    overflow:hidden;
+}
+
+.stars{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:url('https://i.imgur.com/YKY28eT.png');
+    opacity:0.25;
+    animation:move 80s linear infinite;
+}
+
+@keyframes move{
+    from{transform:translateY(0);}
+    to{transform:translateY(-1000px);}
+}
+
+.card{
+    position:relative;
+    width:350px;
+    padding:30px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    box-shadow:0 0 30px rgba(0,0,0,0.4);
+    text-align:center;
+    color:white;
+    z-index:2;
+    animation:fade 1.5s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+    margin-bottom:15px;
+    font-size:28px;
+}
+
+p{
+    font-size:15px;
+    line-height:1.8;
+    color:#e2e8f0;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 22px;
+    border:none;
+    border-radius:15px;
+    background:#ec4899;
+    color:white;
+    cursor:pointer;
+    font-size:15px;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    background:#db2777;
+}
+
+.hidden{
+    display:none;
+}
+
+.final{
+    margin-top:20px;
+    font-size:18px;
+    color:#f9a8d4;
+    animation:fade 1s ease;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="card">
+    <h1>💞Para Iris/Waguri 💌</h1>
+
+    <p>
+        No sabia como decirte esto pero... 
+        <br><br>
+        Desde el primer momento en el que te hablé, supe que te convertirias en alguien especial para mi.Tu haz hecho que mi dia a dia se llene de color y felicidad con tu presencia, y solo con escucharte reir mis días enteros se alegran.Me haz acompañado en todas las situaciones, buenas y malas, y el afecto que te tengo es demasiado grande y ya no puedo sacarte de mi cabeza en mi vida cotidiana, incluso cuando estoy en clases, o antes de dormir asi que decidi hacer esta carta para expresarte lo especial que eres para mi y que sepas lo que verdaderamente siento
+        <br><br>
+        Aunque tu seas mayor y la diferencia de edad sea grande, no evita que yo sienta lo que siento actualmente, y eres la unica persona por la cual daria todo y lucharia por estar contigo hasta en mis ultimos momentos
+    </p>
+
+    <button onclick="mostrar()">
+        Abrir
+    </button>
+
+    <div id="mensaje" class="hidden final">
+        Me gutas mucho, realmente me gustas, se que lo sabes pero me encantaria decirtelo de nuevo, quiero expresarte lo que siento y tambien me gustaría saber tu opiniónde esto, saber si es mutuo ❤️
+    </div>
+</div>
+
+<script>
+function mostrar(){
+    document.getElementById("mensaje").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
+<a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/85679P3P/i-3.png" alt="i-3"></a>
